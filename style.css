@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    /* background-color: lightsalmon; */
+    background-color: var(--secBgc);
+   
+
+}
+
+:root {
+    /* --background: white;
+    --color: black; */
+    /* --secBgc: rgb(0, 0, 0);
+    --secColor: white; */
+    --secBgc: rgb(250, 175, 175);
+    --secColor: rgb(70, 38, 38);
+}
+
+.nav {
+    height: 70px;
+    position: relative;
+    /* background: var(--background) ; */
+    color: var(--secColor);
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgb(26, 25, 25);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    /* border: 1px solid rgba(255, 255, 255, 0.3); */
+    margin: 20px 40px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.nav-title{
+    /* background-color: gray; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 3px 8px; 
+}
+
+.nav-title h1 { 
+    color: black;
+}
+.nav-title img { 
+    height: 50px;
+}
+
+.calculator-form .form {
+    /* border: 1px solid rgb(161, 55, 55); */
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(176, 255, 176);
+    align-items: center;
+    width: 50vw;
+    padding: 40px;
+    gap: 30px;
+    margin: auto;
+    border-radius: 14px;
+    /* box-shadow: 0 0 30px rgb(228, 223, 223); */
+    box-shadow: 0 0 10px rgb(26, 25, 25);
+     position: relative;
+    transform: translate(10% , 10%);
+
+}
+
+.form input {
+    padding: 30px;
+    border: 1px solid rgb(33, 71, 33);
+    width: 100%;
+    /* background-color: rgba(100, 87, 82, 0.731); */
+    background-color: rgba(0, 0, 0, 0.831);
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 14px;
+    color: white;
+    /* box-shadow: 0 0 4px rgb(228, 223, 223); */
+    box-shadow: 0 0 4px rgb(26, 25, 25);
+
+}
+
+.form button {
+    padding: 20px;
+    width: 150px;
+    /* background-color: rgba(255, 160, 122, 0.151); */
+    background-color: rgba(0, 0, 0, 0.831);
+    color: #ffcaca;
+    display: flex;
+    border-radius: 14px;
+    border: none;
+    transition: all .400ms ease-in-out;
+    font-size: 20px;
+    white-space: nowrap;
+    /* box-shadow: 0 0 4px rgb(228, 223, 223); */
+    box-shadow: 0 0 4px rgb(26, 25, 25);
+ /* display: flex; */
+ gap: 5px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+button::before{
+    content: url(./images/buttoun.svg);
+   
+}
+
+button:active {
+    background-color: rgb(88, 41, 22);
+
+}
+
+.result {
+    height: 130px;
+    width: 90%;
+    /* background-color: rgba(255, 160, 122, 0.151); */
+    background-color: rgba(0, 0, 0, 0.831);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: larger;
+    letter-spacing: 1px;
+    /* text-shadow: 1px 1px #401414; */
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    /* box-shadow: 0 0 4px rgb(228, 223, 223); */
+    box-shadow: 0 0 4px rgb(26, 25, 25);
+
+    gap: 8px;
+}
+
+
+
+.form :last-child{
+    height: 130px;
+}
